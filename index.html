@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="game-controller.png" type="image/icon type">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <title>Pick a Bouquet 💐</title>
+</head>
+
+<body>
+  <div class="content-container">
+    <div class="header">
+      I painted three bouquets for you. <br>
+      Choose the one you love most 💐
+    </div>
+
+    <div id="button-wrapper">
+      <button class="bouquet" data-choice="roses">Bouquet 1</button>
+      <button class="bouquet" data-choice="sunflowers">Bouquet 2</button>
+      <button class="bouquet" data-choice="wildflowers">Bouquet 3</button>
+    </div>
+
+    <!-- Result message -->
+    <div class="disappear" id="result"></div>
+
+    <!-- Optional: quick “why?” feedback buttons -->
+    <div class="disappear" id="feedback">
+      <div class="feedback-title">What made you pick it? 🥺</div>
+      <div class="feedback-buttons">
+        <button class="reason" data-reason="colors">The colors</button>
+        <button class="reason" data-reason="vibe">The vibe</button>
+        <button class="reason" data-reason="me">It feels like me</button>
+        <button class="reason" data-reason="us">It reminds me of us</button>
+      </div>
+    </div>
+
+    <div id="score-container">Your choice: —</div>
+    <button class="disappear" id="reset-button">Choose again</button>
+  </div>
+
+  <div class="footer-container">
+    <div class="footer">
+      Made with love | <span>💌</span>
+    </div>
+  </div>
+</body>
+</html>
